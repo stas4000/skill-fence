@@ -1,0 +1,29 @@
+{
+  "name": "skill-fence",
+  "version": "1.0.0",
+  "description": "Zero-dependency pre-install security scanner for AI coding agent skills (SKILL.md, AGENTS.md, CLAUDE.md, setup scripts, and MCP manifests).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "skill-fence": "./bin/skill-fence.js"
+  },
+  "exports": {
+    ".": "./src/scanner.js"
+  },
+  "scripts": {
+    "test": "node --test test/scanner.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "ai-agents",
+    "claude-code",
+    "skills",
+    "skills-sh",
+    "mcp",
+    "prompt-injection",
+    "supply-chain",
+    "security-scanner"
+  ]
+}
