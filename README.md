@@ -2,7 +2,7 @@
 
 Zero-dependency pre-install security scanner for AI coding agent skills (`SKILL.md`, `AGENTS.md`, `CLAUDE.md`, bundled scripts, and MCP JSON manifests).
 
-Built in response to the December 21, 2026 **LeaderboardCoup** disclosure by [JFrog Security Research](https://jfrog.com) / [The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills.html): 4,980–5,050 fake AI agent skills flooded `skills.sh` (~101.4M inflated installs) with `SKILL.md` files instructing coding agents to run bundled setup scripts.
+Built in response to the December 21, 2026 **LeaderboardCoup** disclosure by [JFrog Security Research](https://jfrog.com) / [The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html): 4,980–5,050 fake AI agent skills flooded `skills.sh` (~101.4M inflated installs) with `SKILL.md` files instructing coding agents to run bundled setup scripts.
 
 ## Why this matters (60 real cold-start runs)
 
